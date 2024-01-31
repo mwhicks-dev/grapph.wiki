@@ -1,0 +1,3 @@
+Most of my planning was on paper. Iteration 1 was the main bones of a graph data structure; encoding of vertices and edges, graph relationships, and graph homomorphisms. Most of my planning on this iteration was either from my class notes, or otherwise on paper. For posterity, I've created an iteration 1 UML:
+
+![UML for I1 features (excluding set functions)](https://github.com/mwhicks-dev/grapph/blob/main/docs/i1_uml.png?raw=true)
