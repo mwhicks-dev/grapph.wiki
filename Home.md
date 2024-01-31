@@ -1,0 +1,1 @@
+Welcome to the grapph wiki. grapph is a C++ library meant to simplify the deployment and use of graph abstractions in complex software.
