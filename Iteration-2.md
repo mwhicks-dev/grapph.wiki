@@ -4,10 +4,10 @@
 
 Iteration 2 will step beyond the core features needed for graph abstractions, and focus on enhancements that are useful for software. We will be implementing the following features:
 
-* #3 (remove vertices/edges)
-* #4 (vertex state)
-* #5 (edge weight)
-* #6 (update vertices/edges)
+* [#3](https://github.com/mwhicks-dev/grapph/issues/3) (remove vertices/edges)
+* [#4](https://github.com/mwhicks-dev/grapph/issues/4) (vertex state)
+* [#5](https://github.com/mwhicks-dev/grapph/issues/5) (edge weight)
+* [#6](https://github.com/mwhicks-dev/grapph/issues/6) (update vertices/edges)
 
 ## Requirements
 
